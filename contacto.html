@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Contacto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="oscuro">
+    <header>
+        <h2>D<span id="rojo">P</span></h2>
+        <nav>
+            <a href="index.html">Sobre mí</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <div>
+            <button onclick="document.body.classList.toggle('oscuro')">Tema</button>
+            
+        </div>
+    </header>
+
+    <main>
+        <h2 style="padding-left: 16px;">Contacto</h2>
+        <section class="contenedor-contacto">
+            <div class="informacion-contacto">
+                <h3>Información de contacto</h3>
+                <p>¿Tienes un proyecto en mente o quieres colaborar? Escríbeme a través del formulario o por mis canales directos.</p>
+                <p><strong>Correo:</strong> duvanandresperea16@gmail.com</p>
+                <p><strong>Teléfono:</strong> +57 321 889 7720</p>
+                <p><strong>Ubicación:</strong> Medellín, Colombia</p>
+            </div>
+
+            <div class="formulario-contacto">
+                <h3>Envíame un mensaje</h3>
+                <form action="#" method="post">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+
+                    <label for="motivo">Motivo</label>
+                    <select id="motivo" name="motivo">
+                        <option value="proyecto">Desarrollo Web</option>
+                        <option value="consulta">Consulta general</option>
+                        <option value="otro">Otro</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid ">
+            <a class="navbar-brand" href="#" >MememeLogia( ͡° ͜ʖ ͡°)</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Inico</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">un poco mas</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    contactanos
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Nosotros</a></li>
+                    <li><a class="dropdown-item" href="#">Envia un meme</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">un poco más</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Plantillas</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="buscar..." aria-label="search"/>
+                <button class="btn btn-outline-success" type="submit">Busqueda</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="btn-group" role="group" aria-label="Basic checkbox toggle button group">
+        <input type="checkbox" class="btn-check" id="btncheck1" autocomplete="off">
+        <label class="btn btn-outline-primary" for="btncheck1">Me gusta</label>
+
+        <input type="checkbox" class="btn-check" id="btncheck2" autocomplete="off">
+        <label class="btn btn-outline-warning" for="btncheck2">meh</label>
+
+        <input type="checkbox" class="btn-check" id="btncheck3" autocomplete="off">
+        <label class="btn btn-outline-danger" for="btncheck3">no me gusta</label>
+    </div>
+    <div class="mb-3 mt-5 bg-success">
+        <label for="formGroupExampleInput" class="form-label ">Pon un apodo</label>
+        <input type="text" class="form-control bg-warning " id="formGroupExampleInput" placeholder="Simple y sencillo">
+        </div>
+        <div class="mb-3 mg-0 bg-success">
+        <label for="formGroupExampleInput2" class="form-label ">Ingresa una contraseña</label>
+        <input type="text" class="form-control bg-danger " id="formGroupExampleInput2" placeholder="Numeros y caracteres">
+    </div>
+    <table class="table mt-2">
+        <thead>
+            <tr>
+            <th scope="col bg-danger">ranking mejor meme</th>
+            <th scope="col">apodo</th>
+            <th scope="col">Meme</th>
+            <th scope="col">id.usario</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <th scope="row">1°</th>
+            <td>Diegoso</td>
+            <td>Costeñol</td>
+            <td>@Dip</td>
+            </tr>
+            <tr>
+            <th scope="row bg-danger">2°</th>
+            <td>Yostinini</td>
+            <td>transitas</td>
+            <td>@fat</td>
+            </tr>
+            <tr>
+            <th scope="row">3°</th>
+            <td>Duvanchi</td>
+            <td>roblox</td>
+            <td>@hitl</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="row mt-2 bg-dark ">
+        <div class="col">
+            <div class="card" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoVwWEmI2lfol05_NrL91-pnNKhqfBm41_iB-z7j7e2Q&s=10" class="card-img-top" alt="random1">
+                <div class="card-body">
+                    <h5 class="card-title">Perro alienigena</h5>
+                    <p class="card-text">Simple e util para memes sin contexto</p>
+                    <a href="#" class="btn btn-primary">Mesirve</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTGFDt1Inp3mhAW0YKKfUxpwM_3-Snewskjdrn0vYiIw&s=10" class="card-img-top" alt="random2">
+                <div class="card-body">
+                    <h5 class="card-title">SuperBros</h5>
+                    <p class="card-text">Para memes donde se juzgue alguna acción</p>
+                    <a href="#" class="btn btn-primary">Mesirve</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDUJ17ixKKbkYTVWpG45qYBuPRv4PBWzVyWgvfHRd89A&s=10" class="card-img-top" alt="random3">
+                <div class="card-body">
+                    <h5 class="card-title">Riblox</h5>
+                    <p class="card-text">Cuando dicen algo random o muy loco</p>
+                    <a href="#" class="btn btn-primary">mesirve</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj3AJHGlnGtaB0O4MsDjGx-NqopHOBA2RcrnQTT4CBgQ&s=10" class="card-img-top" alt="random4">
+                <div class="card-body">
+                    <h5 class="card-title">amongus</h5>
+                    <p class="card-text">plantilla variada para multiples usos</p>
+                    <a href="#" class="btn btn-primary">mesirve</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

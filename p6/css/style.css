@@ -1,0 +1,99 @@
+:root {
+    --color-primario: #9da2b7;
+    --color-fondo-pagina: #30aad7;;
+    --color-fondo-tarjeta: #eee4e4; 
+    --color-texto: #0a0a0a; 
+    --color-texto-secundario: #eddcdc; 
+    --espaciado: 20px;
+    --radio-borde: 12px;
+}
+
+.oscuro {
+    --color-primario: #e0d6e0;
+    --color-fondo-pagina: #58065a;;
+    --color-fondo-tarjeta: #d785f0; 
+    --color-texto: #416dc0; 
+    --color-texto-secundario: #c5b4b4; 
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto);
+}
+/* body de como se vera la pagina en general y el texto de la misma pagina*/
+h1{
+    color: var(--color-texto);
+    text-align: center;
+    font-size: 28px; 
+}
+/*referencio al titulo h1 en que posicion este ubicado y en que tamaño lo quiero */
+header{
+    display: inline-block;
+    padding: 20px;
+    width: 70%;
+    margin-left: 170px;
+    margin-right: 90px;
+    background-color: var(--color-primario);
+    border-radius: var(--radio-borde);
+}
+/* referencio todo el encabezado, sus margenes, tamaño, forma del borde, el color de fondo del cuadro y como este alineado */
+.logo{
+    color: var(--color-texto);
+    float: left;
+}
+/*logo este ubicado a la izquierda*/
+nav{
+    float: right;
+}
+/*Que todo el nav este a la derecha*/
+nav a{
+    text-decoration: none;
+    margin-right: 10px;
+    color: var(--color-texto);
+}
+/* elimino el subrayado, marco el tamaño de margen y el color de las letras*/
+.main{
+    text-align: center;
+}
+/*ubico todo el main al centro*/
+.main h2{
+    color: var(--color-texto-secundario);
+    font-size: 46px;
+}
+/* Que solo el titulo h2 sea blanco y tamaño diferente*/
+.main p{
+    color: var(--color-texto);
+    font-size: 20px;
+}
+/*tamano del texto*/
+.Get-Started{
+    background-color:var(--color-fondo-tarjeta);
+    font-size: 28px;
+    border-radius: var(--radio-borde);
+    color:var(--color-texto);
+    padding: 5px;
+    border: none;
+}
+/*le asigno un color de fondo al bototn,su tamaño, la forma de sus bordes, el color de la letra dentro de el y que no resalte sus bordes */
+.rectangulos{
+    display: flex;
+    margin-left: 400px;
+    margin-top: 50px;
+    
+}
+/*defino como quiero que se comporte todo este bloque, con sus margenes de izquierda y derecha*/
+.rectangulos article{
+    margin-right: 25px;
+    background-color:var(--color-fondo-tarjeta);
+    padding: var(--espaciado);
+    border-radius: var(--radio-borde);
+}
+/*defino la margen entre ellos, el color de fondo de los rectangulos,la distancia de las letras entre los bordes y la forma del rectangulo*/
+#boton-tema{
+    border: none;
+    border-radius: var(--radio-borde);
+    background-color: var(--color-texto-secundario);
+    color: var(--color-texto);
+}

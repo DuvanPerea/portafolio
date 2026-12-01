@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body>
+    <header class="bg-white shadow-sm px-6 py-4 flex justify-between items-center">
+        <a href="#" class="text-xl font-bold text-gray-800">Memelogia</a>
+        <nav class="flex gap-6">
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition">Inicio</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition">acerca de</a>
+        </nav>
+    </header>
+    <!--Perfil-->
+    <div class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+        <div class="max-w-sm w-full bg-white rounded-xl shadow-md p-6 flex flex-col items-center text-center">
+            <!-- ciruculo-->
+            <div class="w-24 h-24 bg-gray-200 rounded-full mb-4"></div>
+            <h2 class="text-xl font-bold text-gray-900">Duvan Perea</h2>
+            <p class=""></p>
+            <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-5 py-2 rounded-lg transition">Ver perfil</button>
+        </div>
+    </div>
+    <!--Lista de tareas-->
+    <ul class="max-w-md mx-auto space-y-3 p-4">
+        <li class="bg-white border border-gray-200 rounded-lg p-4 line-through text-gray-400">Tarea 1</li>
+        <li class="bg-white border border-gray-200 rounded-lg p4 text-gray-800">Tarea 2</li>
+        <li class="bg-white border border-gray-200 rounded-lg p4 text-gray-800">Tarea 3</li>
+    </ul>
+    <!-- galeria-->
+    <div class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="h-40 bg-red-400 rounded-xl shadow-sm"></div>
+        <div class="h-40 bg-blue-400 rounded-xl shadow-sm"></div>
+        <div class="h-40 bg-purple-400 rounded-xl shadow-sm"></div>
+        <div class="h-40 bg-green-400 rounded-xl shadow-sm"></div>
+        <div class="h-40 bg-pink-400 rounded-xl shadow-sm"></div>
+        <div class="h-40 bg-orange-400 rounded-xl shadow-sm"></div>
+
+    </div>
+    <!--Formulario registro-->
+    <div class="min-h-screen bg-gray-50 flex items-center justify-center p-4">
+        <form class="max-w-md w-full bg-white p-8 rounded-xl shadow-md space-y-5">
+            <h2 class="text-2xl font-bold text-gray-800 text-center">crear cuenta</h2>
+            <div>
+                <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+                <input type="text" id="nombre" placeholder="ej. Duvan perea" class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 ">
+            </div>
+            <div>
+                <label for="correo" class="block text-sm font-medium text-gray-700 mb-1">Correo electronico</label>
+                <input type="email" id="correo" placeholder="correo@gmail.com" class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 ">
+            </div>
+            <div>
+                <label for="contraseña" class="block text-sm font-medium text-gray-700 mb-1">contraseña</label>
+                <input type="password" id="contraseña" placeholder="......" class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 ">
+            </div>
+            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2.5 rounded-lg transition">Registrarse</button>
+        </form>
+    </div>
+    <!--Precios-->
+    <div class="max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+        <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-800">Basico</h3>
+            <p class="text-3xl font-bold text-gray-900 my-4">$9 <span class="text-sm font-normal text-gray-500">/mes</span></p>
+            <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                <li>1 proyecto activo</li>
+                <li>Soporte por correo</li>
+            </ul>
+            <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium py-2 rounded-lg transition">Elegir Basico</button>
+        </div>
+        <div class="bg-white border-2 border-blue-600 rounded-xl p-6 shadow-xl">
+            <span class="bg-blue-100 text-blue-700 texte-xs font-bold uppercase px-2.5 py-0.5 rounded-full">Mas popular</span>
+            <h3 class="texte-lg font-semibold texte-gray-800 mt-2">Pro</h3>
+            <p class="text-3xl font-bold text-gray-900 my-4">$29 <span class="text-sm font-normal text-gray-500">/mes</span></p>
+            <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                <li>Proyectos ilimitados</li>
+                <li>Soporte tecnico</li>
+                <li>analitica avanzada</li>
+            </ul>
+            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded-lg transition">Elegir Pro</button>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-800">Empresas</h3>
+            <p class="text-3xl font-bold text-gray-900 my-4">$99 <span class="text-sm font-normal text-gray-500">/mes</span></p>
+            <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                <li>Todo lo del plan Pro</li>
+                <li>Servidor dedicado</li>
+                <li>Gestor de cuenta asignado</li>
+            </ul>
+            <button class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium py-2 rounded-lg transition">Contactar ventas</button>
+        </div>
+
+    </div>
+
+
+    
+
+</body>
+</html>

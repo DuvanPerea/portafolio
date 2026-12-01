@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Sobre mí</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="oscuro">
+    <header>
+        <h2>D<span id="rojo">P</span></h2>
+        <nav>
+            <a href="index.html">Sobre mí</a>
+            <a href="proyectos.html">Proyectos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <div>
+            <button onclick="document.body.classList.toggle('oscuro')">Tema</button>
+            
+        </div>
+    </header>
+
+    <main>
+        <section class="principal">
+            <div class="informacion">
+                <h1>Hola, soy <span id="rojo">Duvan Andres Perea Lozano</span></h1>
+                <h3>Desarrollador Front-End</h3>
+                <p>Creo sitios y aplicaciones web claras, funcionales y adaptables, combinando diseño visual con lógica de programación para resolver problemas reales.</p>
+                <button onclick="location.href='proyectos.html'">Ver proyectos</button>
+                <button onclick="location.href='contacto.html'">Contactar</button>
+            </div>
+            <div class="foto">
+                <img src="img/perfil.jpeg" alt="Foto de perfil">
+            </div>
+        </section>
+
+        <h2 style="padding-left: 26px;">Proyectos destacados</h2>
+        <section class="proyectosDestacados">
+            <article>
+                <a href="p1/index.html" target="_blank">
+                    <img src="img/p1.png" alt="Proyecto p1">
+                </a>
+                <h3> Monster-fotos</h3>
+                <p>Sitio landing page para un servicio de impresión de fotografías, carteleras y pancartas de gran formato.</p>
+            </article>
+
+            <article>
+                <a href="p2/index.html" target="_blank">
+                    <img src="img/p2.png" alt="Proyecto p2">
+                </a>
+                <h3> MemeLogia</h3>
+                <p>Artículo y guía interactiva sobre cómo crear memes virales, con suscripción al correo y barra lateral de contenidos</p>
+            </article>
+
+            <article>
+                <a href="p3/index.html" target="_blank">
+                    <img src="img/p3.png" alt="Proyecto p3">
+                </a>
+                <h3>MemeLogia (Ranking y Votación)</h3>
+                <p>Interfaz con barra de búsqueda, botones de reacción, campos de registro y tabla de ranking de memes.</p>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
